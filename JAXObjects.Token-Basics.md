@@ -41,7 +41,7 @@ JAXObjects.Token tk2 = new();<br>
 tk2.CopyFrom(tk1);<br>
 <br>
 // Now make tk3 a reference to tk2 so that<br>
-// if a change occurs in<br> either, both will
+// if a change occurs in either, both will<br>
 // see the change.<br>
 JAXObjects.Token tk3 = new();<br>
 tk3 = tk2;<br>
